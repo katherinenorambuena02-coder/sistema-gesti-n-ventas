@@ -1,0 +1,133 @@
+Sistema de Gestión de Ventas
+Descripción del Proyecto
+
+Este proyecto consiste en el desarrollo de un sistema básico de gestión de ventas utilizando una base de datos relacional en SQL.
+
+Fue desarrollado como parte del Módulo 7 – Creación y Manipulación de Tablas, aplicando conceptos fundamentales de bases de datos relacionales.
+
+El sistema permite:
+
+Registrar clientes
+
+Registrar productos
+
+Registrar ventas
+
+Analizar información mediante consultas SQL
+
+Objetivo
+
+Diseñar e implementar una base de datos relacional funcional que permita:
+
+Crear y relacionar tablas mediante claves primarias y foráneas.
+
+Insertar datos de prueba.
+
+Ejecutar consultas simples y avanzadas.
+
+Aplicar funciones de agregación y subconsultas.
+
+Modificar y administrar tablas mediante comandos DDL y DML.
+
+Estructura de la Base de Datos
+
+El sistema está compuesto por tres tablas principales:
+
+Clientes
+
+id_cliente (PRIMARY KEY)
+
+nombre
+
+ciudad
+
+email
+
+telefono
+
+Productos
+
+id_producto (PRIMARY KEY)
+
+nombre
+
+precio
+
+categoria
+
+stock (agregado posteriormente con ALTER TABLE)
+
+Ventas
+
+id_venta (PRIMARY KEY)
+
+id_cliente (FOREIGN KEY)
+
+id_producto (FOREIGN KEY)
+
+fecha
+
+cantidad
+
+Las relaciones garantizan la integridad referencial entre clientes, productos y ventas.
+
+Tecnologías Utilizadas
+
+SQL
+
+SQLite Online
+
+GitHub
+
+Funcionalidades Implementadas
+
+✔ Creación de tablas con CREATE TABLE
+✔ Inserción de datos con INSERT INTO
+✔ Consultas simples con SELECT y WHERE
+✔ Relaciones con JOIN
+✔ Consultas agrupadas con SUM(), COUNT(), GROUP BY
+✔ Subconsultas (consultas anidadas)
+✔ Modificación de tablas con ALTER TABLE
+✔ Actualización de datos con UPDATE
+✔ Eliminación de registros con DELETE
+
+Ejemplos de Análisis Realizados
+
+Total gastado por cliente
+
+Producto más vendido
+
+Cliente que más gastó
+
+Clientes con más de una compra
+
+Actualización automática de stock
+
+Cómo Ejecutar el Proyecto
+
+Ingresar a https://sqliteonline.com/
+
+Seleccionar el entorno SQLite.
+
+Copiar el contenido del archivo Sistema_Gestion_Ventas.sql.
+
+Ejecutar el script completo.
+
+Conclusión
+
+Este proyecto demuestra la aplicación práctica de:
+
+Modelado relacional
+
+Normalización básica
+
+Integridad referencial
+
+Consultas simples y avanzadas en SQL
+
+El sistema desarrollado es funcional, escalable y representa una implementación real de gestión de ventas en una pyme comercial.
+
+Autora
+
+Katherine Norambuena Velásquez
+Proyecto académico – SQL
